@@ -1,3 +1,9 @@
+## v1.0.59 (patch)
+
+Changes since v1.0.58:
+
+- Reject schemas deeper than the converter can read ([@ImmortalWhiteIsBack](https://github.com/ImmortalWhiteIsBack))
+
 ## v1.0.59-pre.2 (prerelease)
 
 Changes since v1.0.59-pre.1:

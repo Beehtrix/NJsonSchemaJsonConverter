@@ -1,6 +1,6 @@
-## v1.0.59-pre.2 (prerelease)
+## v1.0.59 (patch)
 
-Changes since v1.0.59-pre.1:
+Changes since v1.0.58:
 
-- Bump Polyfill from 11.4.5 to 12.0.0 (dependabot[bot])
+- Reject schemas deeper than the converter can read ([@ImmortalWhiteIsBack](https://github.com/ImmortalWhiteIsBack))
 
