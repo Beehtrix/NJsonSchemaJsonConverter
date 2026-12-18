@@ -549,14 +549,15 @@ Changes since v1.0.0:
 
 - Sync scripts\PSBuild.psm1 (ktsu[bot])
 
-## v1.0.0
-
-Changes since v1.0.0-pre.19:
+## v1.0.0 (major)
 
 - Remove obsolete build configuration files and scripts, including Directory.Build.props, Directory.Build.targets, and various PowerShell scripts for metadata and version management. Add copyright information to NJsonSchemaJsonConverter.cs. (matt-edmondson)
 - Update project SDK to ktsu.Sdk.Lib version 1.8.0 (matt-edmondson)
 - Update packages (matt-edmondson)
 - Add LICENSE template (matt-edmondson)
+- Add mailmap (matt-edmondson)
+- Add automation scripts for metadata generation and project management (matt-edmondson)
+- Initial commit (matt-edmondson)
 
 ## v1.0.0-pre.19 (prerelease)
 
